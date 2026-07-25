@@ -14,6 +14,10 @@ Final project for Cornell's ECE 4760 (Designing with Microcontrollers): a pair o
 - **Recalibration:** a button on each stick re-zeros the yaw/pitch/roll origin so the "kit" can be reoriented to the player's stance on the fly.
 - **Hardware:** two independent Raspberry Pi Pico (RP2040) microcontrollers, one per stick, each driving a DFPlayer Mini MP3 module and speaker over UART; firmware written in C using protothreads for concurrent IMU polling, hit detection, mode switching, and button handling.
 
+## Demo Video
+
+[![Airdrum Kit demo video](https://img.youtube.com/vi/zrTrFg73C7o/hqdefault.jpg)](https://www.youtube.com/watch?v=zrTrFg73C7o)
+
 **[View the full project write-up →](https://ece4760.github.io/Projects/Fall2025/ch2233_ljl97_amb663/index.html)**
 
-The site includes the complete technical report (math derivations, hardware schematic, bill of materials, results/testing, and demo video) and full commented C source listing.
+The site includes the complete technical report (math derivations, hardware schematic, bill of materials, results/testing) and full commented C source listing.
