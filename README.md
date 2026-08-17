@@ -13,9 +13,8 @@ This repository showcases selected academic, personal, and professional engineer
 ### Cornell Formula Racing
 - [Cornell FSAE](./Cornell-FSAE/README.md)  
 
-### Projects
-- [Academic Projects](./Academic-Projects/README.md)  
-- [Personal Projects](./Personal-Projects/README.md) *(Todo)*  
+### Academic Projects
+- [Airdrum Kit](./Airdrum-Kit/README.md)  
 
 ---
 
