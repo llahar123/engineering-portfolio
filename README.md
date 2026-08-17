@@ -11,7 +11,7 @@ This repository showcases selected academic, personal, and professional engineer
 - [Tivoly Internship](./Tivoly-Internship/README.md)  
 
 ### Cornell Formula Racing
-- [Cornell FSAE](./Cornell-FSAE/README.md)  
+- [Test ECU](./Test-ECU/README.md)  
 
 ### Academic Projects
 - [Airdrum Kit](./Airdrum-Kit/README.md)  
