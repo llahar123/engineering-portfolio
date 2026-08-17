@@ -15,6 +15,7 @@ This repository showcases selected academic, personal, and professional engineer
 
 ### Academic Projects
 - [Airdrum Kit](./Airdrum-Kit/README.md)  
+- [8-bit RISC-V Processor](./VLSI-Processor/README.md)  
 
 ---
 
