@@ -1,6 +1,6 @@
 # Engineering Portfolio
 
-This repository showcases selected engineering projects spanning internships, Cornell Formula Racing, and academic coursework — reflecting hands-on experience in embedded systems, PCB design, transistor-level VLSI layout, mechanical CAD, and firmware development.
+This repository is a portfolio of my engineering work, showcasing projects from internships, coursework, and extracurriculars.
 
 ---
 
