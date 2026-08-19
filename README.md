@@ -7,9 +7,9 @@ This repository is a portfolio of my engineering work, showcasing projects from 
 ## Project Index
 
 ### Internships
+- [Anduril Internship](./Anduril-Internship/README.md) *(Todo)*  
 - [Fabric8Labs Internship](./Fabric8Labs-Internship/README.md)  
 - [Tivoly Internship](./Tivoly-Internship/README.md)  
-- [Anduril Internship](./Anduril-Internship/README.md) *(Todo)*  
 
 ### Cornell Formula Racing
 - [Test ECU](./Test-ECU/README.md)  
