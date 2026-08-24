@@ -13,10 +13,13 @@ This repository is a portfolio of my engineering work, showcasing projects from 
 
 ### Cornell Formula Racing
 - [Test ECU](./Test-ECU/README.md)  
+- [BMS Motherboard](./BMS-Motherboard/README.md) *(Todo)*  
+- [Accumulator Control Unit (ACU)](./Accumulator-Control-Unit/README.md) *(Todo)*  
 
 ### Academic Projects
 - [Airdrum Kit](./Airdrum-Kit/README.md)  
 - [8-bit RISC-V Processor](./VLSI-Processor/README.md)  
+- [Microscale Opto-Electronically Transduced Electrode (MOTE)](./MOTE/README.md) *(Todo)*  
 
 ---
 
