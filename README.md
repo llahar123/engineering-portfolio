@@ -19,7 +19,7 @@ This repository is a portfolio of my engineering work, showcasing projects from 
 ### Academic Projects
 - [Airdrum Kit](./Airdrum-Kit/README.md)  
 - [8-bit RISC-V Processor](./VLSI-Processor/README.md)  
-- [Microscale Opto-Electronically Transduced Electrode (MOTE)](./MOTE/README.md) *(Todo)*  
+- [Microscale Opto-Electronically Transduced Electrode (MOTE)](./MOTE/README.md)  
 
 ---
 
